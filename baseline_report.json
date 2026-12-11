@@ -1,0 +1,196 @@
+{
+  "total_cases": 18,
+  "matching_expectations": 18,
+  "matching_briefs": 12,
+  "expected_briefs": 12,
+  "matching_rejections": 6,
+  "expected_rejections": 6,
+  "truncated_previews": 4,
+  "retained_key_facts": 16,
+  "annotated_key_facts": 20,
+  "cases": [
+    {
+      "id": "writing-workshop",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": true,
+      "retained_facts": [
+        "Thursday at 2 p.m.",
+        "Room 204"
+      ],
+      "missing_facts": [
+        "Extra paper will be available"
+      ]
+    },
+    {
+      "id": "library-pickup",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "shelf B",
+        "Monday at noon"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "extra-whitespace",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Room 17",
+        "Public notes are on the course page"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "accented-characters",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Café Juniper",
+        "one printed draft"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "empty-body",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [],
+      "missing_facts": []
+    },
+    {
+      "id": "exactly-24-words",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Studio 3",
+        "at noon"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "shuttle-time-at-end",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": true,
+      "retained_facts": [],
+      "missing_facts": [
+        "last westbound shuttle now leaves at 8:45 p.m."
+      ]
+    },
+    {
+      "id": "tutoring-deadline-at-end",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": true,
+      "retained_facts": [],
+      "missing_facts": [
+        "Availability is due Tuesday at 11 a.m."
+      ]
+    },
+    {
+      "id": "quoted-agenda",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Page 2 has the reading list"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "short-fragment",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Friday rehearsal canceled"
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "hyphenated-opening",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": false,
+      "retained_facts": [
+        "Same-day camera checkout",
+        "10 a.m.–4 p.m."
+      ],
+      "missing_facts": []
+    },
+    {
+      "id": "one-word-past-limit",
+      "expected": "brief",
+      "outcome": "brief",
+      "matches_expected": true,
+      "preview_truncated": true,
+      "retained_facts": [
+        "Saturday at ten",
+        "Room 5"
+      ],
+      "missing_facts": [
+        "practice language is Spanish"
+      ]
+    },
+    {
+      "id": "missing-sender",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "Expected exactly three fields: subject, sender, and body."
+    },
+    {
+      "id": "extra-tag",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "Expected exactly three fields: subject, sender, and body."
+    },
+    {
+      "id": "nested-body",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "All message fields must be strings."
+    },
+    {
+      "id": "numeric-subject",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "All message fields must be strings."
+    },
+    {
+      "id": "blank-sender",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "Sender and subject must contain text."
+    },
+    {
+      "id": "array-of-messages",
+      "expected": "rejection",
+      "outcome": "rejection",
+      "matches_expected": true,
+      "reason": "Expected exactly three fields: subject, sender, and body."
+    }
+  ]
+}
