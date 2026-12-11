@@ -1,0 +1,236 @@
+[
+  {
+    "id": "writing-workshop",
+    "message": {
+      "sender": "Fictional Campus Writing Center",
+      "subject": "Writing workshop moved to Thursday",
+      "body": "The workshop will meet Thursday at 2 p.m. in Room 204. The topic is revising a first draft. Please bring one page of notes. Extra paper will be available."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Campus Writing Center",
+        "subject": "Writing workshop moved to Thursday",
+        "preview": "The workshop will meet Thursday at 2 p.m. in Room 204. The topic is revising a first draft. Please bring one page of notes.",
+        "preview_truncated": true
+      },
+      "key_facts": ["Thursday at 2 p.m.", "Room 204", "Extra paper will be available"]
+    }
+  },
+  {
+    "id": "library-pickup",
+    "message": {
+      "sender": "Sample Library Desk",
+      "subject": "Book ready for pickup",
+      "body": "The reserved book is on shelf B until Monday at noon. The library desk opens at 9 a.m."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Sample Library Desk",
+        "subject": "Book ready for pickup",
+        "preview": "The reserved book is on shelf B until Monday at noon. The library desk opens at 9 a.m.",
+        "preview_truncated": false
+      },
+      "key_facts": ["shelf B", "Monday at noon"]
+    }
+  },
+  {
+    "id": "extra-whitespace",
+    "message": {
+      "sender": "  Fictional\tChemistry Group ",
+      "subject": " Thursday\nmeeting ",
+      "body": "  Meet in\tRoom 17.\n\nPublic notes  are on the course page.  "
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Chemistry Group",
+        "subject": "Thursday meeting",
+        "preview": "Meet in Room 17. Public notes are on the course page.",
+        "preview_truncated": false
+      },
+      "key_facts": ["Room 17", "Public notes are on the course page"]
+    }
+  },
+  {
+    "id": "accented-characters",
+    "message": {
+      "sender": "Café Juniper",
+      "subject": "Résumé session",
+      "body": "Alejandra will lead the résumé session at Café Juniper. Bring one printed draft."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Café Juniper",
+        "subject": "Résumé session",
+        "preview": "Alejandra will lead the résumé session at Café Juniper. Bring one printed draft.",
+        "preview_truncated": false
+      },
+      "key_facts": ["Café Juniper", "one printed draft"]
+    }
+  },
+  {
+    "id": "empty-body",
+    "message": {
+      "sender": "Fictional Campus Gallery",
+      "subject": "End of term greeting",
+      "body": ""
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Campus Gallery",
+        "subject": "End of term greeting",
+        "preview": "",
+        "preview_truncated": false
+      },
+      "key_facts": []
+    }
+  },
+  {
+    "id": "exactly-24-words",
+    "message": {
+      "sender": "Sample Student Radio",
+      "subject": "Orientation on Friday",
+      "body": "The student radio group meets Friday in Studio 3. New volunteers can observe the mixer demonstration before the program begins at noon that day."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Sample Student Radio",
+        "subject": "Orientation on Friday",
+        "preview": "The student radio group meets Friday in Studio 3. New volunteers can observe the mixer demonstration before the program begins at noon that day.",
+        "preview_truncated": false
+      },
+      "key_facts": ["Studio 3", "at noon"]
+    }
+  },
+  {
+    "id": "shuttle-time-at-end",
+    "message": {
+      "sender": "Sample Shuttle Service",
+      "subject": "Evening timetable update",
+      "body": "The campus shuttle team reviewed passenger comments at its monthly meeting and discussed several possible changes to the evening schedule before releasing this update. The last westbound shuttle now leaves at 8:45 p.m."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Sample Shuttle Service",
+        "subject": "Evening timetable update",
+        "preview": "The campus shuttle team reviewed passenger comments at its monthly meeting and discussed several possible changes to the evening schedule before releasing this update.",
+        "preview_truncated": true
+      },
+      "key_facts": ["last westbound shuttle now leaves at 8:45 p.m."]
+    }
+  },
+  {
+    "id": "tutoring-deadline-at-end",
+    "message": {
+      "sender": "Fictional Peer Tutors",
+      "subject": "Upcoming tutoring schedule",
+      "body": "The peer tutors met twice this month to review the calendar, compare reservations with room capacity, and plan coverage for the upcoming course registration. Availability is due Tuesday at 11 a.m."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Peer Tutors",
+        "subject": "Upcoming tutoring schedule",
+        "preview": "The peer tutors met twice this month to review the calendar, compare reservations with room capacity, and plan coverage for the upcoming course registration.",
+        "preview_truncated": true
+      },
+      "key_facts": ["Availability is due Tuesday at 11 a.m."]
+    }
+  },
+  {
+    "id": "quoted-agenda",
+    "message": {
+      "sender": "Fictional Reading Group",
+      "subject": "Today’s agenda",
+      "body": "Today’s agenda includes a section called \"Next steps\". Page 2 has the reading list."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Reading Group",
+        "subject": "Today’s agenda",
+        "preview": "Today’s agenda includes a section called \"Next steps\". Page 2 has the reading list.",
+        "preview_truncated": false
+      },
+      "key_facts": ["Page 2 has the reading list"]
+    }
+  },
+  {
+    "id": "short-fragment",
+    "message": {
+      "sender": "Sample Rehearsal Crew",
+      "subject": "Friday rehearsal",
+      "body": "Friday rehearsal canceled due to room repairs"
+    },
+    "expected": {
+      "brief": {
+        "sender": "Sample Rehearsal Crew",
+        "subject": "Friday rehearsal",
+        "preview": "Friday rehearsal canceled due to room repairs",
+        "preview_truncated": false
+      },
+      "key_facts": ["Friday rehearsal canceled"]
+    }
+  },
+  {
+    "id": "hyphenated-opening",
+    "message": {
+      "sender": "Fictional Equipment Desk",
+      "subject": "Camera checkout",
+      "body": "Same-day camera checkout is available from 10 a.m.–4 p.m. at the equipment desk."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Fictional Equipment Desk",
+        "subject": "Camera checkout",
+        "preview": "Same-day camera checkout is available from 10 a.m.–4 p.m. at the equipment desk.",
+        "preview_truncated": false
+      },
+      "key_facts": ["Same-day camera checkout", "10 a.m.–4 p.m."]
+    }
+  },
+  {
+    "id": "one-word-past-limit",
+    "message": {
+      "sender": "Sample Language Exchange",
+      "subject": "Practice hour",
+      "body": "The monthly language exchange meets on Saturday at ten in Room 5. This session covers greetings and sharing directions. The optional practice language is Spanish."
+    },
+    "expected": {
+      "brief": {
+        "sender": "Sample Language Exchange",
+        "subject": "Practice hour",
+        "preview": "The monthly language exchange meets on Saturday at ten in Room 5. This session covers greetings and sharing directions. The optional practice language is",
+        "preview_truncated": true
+      },
+      "key_facts": ["Saturday at ten", "Room 5", "practice language is Spanish"]
+    }
+  },
+  {
+    "id": "missing-sender",
+    "message": {"subject": "Room update", "body": "The meeting is in Room 8."},
+    "expected": {"error_contains": "Expected exactly three fields"}
+  },
+  {
+    "id": "extra-tag",
+    "message": {"sender": "Sample Study Group", "subject": "Room update", "body": "The meeting is in Room 8.", "tags": ["schedule"]},
+    "expected": {"error_contains": "Expected exactly three fields"}
+  },
+  {
+    "id": "nested-body",
+    "message": {"sender": "Sample Study Group", "subject": "Room update", "body": {"text": "The meeting is in Room 8."}},
+    "expected": {"error_contains": "must be strings"}
+  },
+  {
+    "id": "numeric-subject",
+    "message": {"sender": "Sample Study Group", "subject": 42, "body": "The meeting is in Room 8."},
+    "expected": {"error_contains": "must be strings"}
+  },
+  {
+    "id": "blank-sender",
+    "message": {"sender": " \t ", "subject": "Room update", "body": "The meeting is in Room 8."},
+    "expected": {"error_contains": "must contain text"}
+  },
+  {
+    "id": "array-of-messages",
+    "message": [{"sender": "Sample Study Group", "subject": "Room update", "body": "The meeting is in Room 8."}],
+    "expected": {"error_contains": "Expected exactly three fields"}
+  }
+]
